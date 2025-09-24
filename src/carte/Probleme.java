@@ -2,8 +2,17 @@ package carte;
 
 public abstract class Probleme extends Carte {
 
-	public Probleme() {
-		// TODO Auto-generated constructor stub
+	private Type type;
+
+	public Type getType() {
+		return type;
 	}
+
+	public Probleme(Type type) {
+		super();
+		this.type = type;
+	}
+	
+
 
 }
